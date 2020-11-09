@@ -31,3 +31,11 @@ Als je nog geen rol hebt met de naam `Member`, zal LionCreators er een aanmaken,
 Als je al een rol hebt met de naam `Member`, verandert er niets.
 
 U kunt de naam van deze rol in de configuratie wijzigen, maar zorg ervoor dat de naam van de rol overeenkomt met die in de configuratie, anders wordt er een fout weergegeven.
+
+***
+**Muted**
+***
+Als je nog geen rol hebt met de naam `Muted` zal LionCreators er een aanmaken, met standaardrechten behalve `SEND_MESSAGES` en `SEND_TTS_MESSAGES` en zal de standaardkleur zijn. U moet de machtigingen ervan configureren, zoals u dat wilt.
+Als je al een rol met de naam `Muted ` hebt verandert er niets, dus je moet ervoor zorgen dat de rechten zijn ingesteld zodat ze niet kunnen praten.
+
+U kunt de naam van deze rol in de configuratie wijzigen, maar zorg ervoor dat de naam van de rol overeenkomt met die in de configuratie, anders wordt er een fout weergegeven.
