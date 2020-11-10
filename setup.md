@@ -60,7 +60,7 @@ U kunt de naam van deze rol in de configuratie wijzigen, maar zorg ervoor dat de
 **Categories**
 
 **Tickets**
-Om supporttickets netjes te houden, plaatst Zeltux ze in hun eigen categorie, standaard genaamd `tickets`, maar dit kan in de config.
+Om supporttickets netjes te houden, plaatst LionCreators ze in hun eigen categorie, standaard genaamd `tickets`, maar dit kan in de config.
 Zorg ervoor dat u de categorie tickets en de naam van de categorie in de configuratie hetzelfde houdt, anders verschijnt er een foutmelding.
 
 Standaard zijn de machtigingen voor dit kanaal zo ingesteld dat alleen mensen met de rol van `management `en `staff `het kunnen zien.
